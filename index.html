@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>vikeshcodes — software engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- gsap -->
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="three-bg"></canvas>
+
+  <!-- loader -->
+  <div id="loader">
+    <h1 id="logo">vikeshcodes</h1>
+  </div>
+
+  <!-- hero -->
+  <section class="hero">
+    <h1 id="name">vikeshcodes</h1>
+    <p id="title">software engineer – web applications</p>
+    <div class="hero-buttons">
+      <a href="#projects">view projects</a>
+      <a href="#contact" class="outline">hire me</a>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section class="section" id="about">
+    <h2>about me</h2>
+    <p id="aboutText"></p>
+  </section>
+
+  <!-- skills -->
+  <section class="section dark">
+    <h2>skills</h2>
+    <div id="skills" class="cards"></div>
+  </section>
+
+  <!-- projects -->
+  <section class="section" id="projects">
+    <h2>projects</h2>
+    <div id="projectsList" class="cards"></div>
+  </section>
+
+  <!-- contact -->
+  <section class="section dark" id="contact">
+    <h2>contact</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="name" required />
+      <input type="email" placeholder="email" required />
+      <textarea placeholder="message"></textarea>
+      <button type="submit">send message</button>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="three-bg.js"></script>
+
+
+</body>
+
+</html>
