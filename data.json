@@ -1,23 +1,23 @@
 {
-  "about": "i am a software engineer focused on building scalable, high-performance web applications using modern frontend and backend architectures.",
+  "about": "I am a software engineer focused on building scalable, high-performance web applications using modern frontend and backend architectures.",
   "skills": [
-    "html",
-    "css",
-    "javascript",
-    "node.js",
-    "express",
-    "mongodb",
-    "gsap",
-    "system design"
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "GSAP",
+    "System Design"
   ],
   "projects": [
     {
-      "name": "college notes platform",
-      "desc": "centralized academic resources platform"
+      "name": "College Notes Platform",
+      "desc": "Centralized Academic Resources Platform"
     },
     {
-      "name": "vikeshcodes portfolio",
-      "desc": "cinematic developer portfolio"
+      "name": "VikeshCodes Portfolio",
+      "desc": "Cinematic Developer Portfolio"
     }
   ]
 }
