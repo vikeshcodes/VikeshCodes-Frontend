@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# block unnecessary system paths (future-safe)
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# sitemap location
+Sitemap: https://vikeshcodes.in/sitemap.xml
